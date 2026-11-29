@@ -311,6 +311,7 @@ If `find_endpoint` or another SocialTap tool is in your tool list, use the tools
 | YouTube · Engagement | `GET /v1/youtube/engagement` | 1 credit per request | [docs](https://socialtap.dev/docs/reference/youtube/engagement/index.md) |
 | YouTube · Hashtag Videos | `GET /v1/youtube/hashtag_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/hashtag-posts/index.md) |
 | YouTube · Playlist | `GET /v1/youtube/playlist` | 1 credit per request | [docs](https://socialtap.dev/docs/reference/youtube/playlist/index.md) |
+| YouTube · Playlist Videos | `GET /v1/youtube/playlist_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/playlist-posts/index.md) |
 | YouTube · Channel Playlists | `GET /v1/youtube/playlists` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/playlists/index.md) |
 | YouTube · Video | `GET /v1/youtube/post` | 1 credit per request | [docs](https://socialtap.dev/docs/reference/youtube/post/index.md) |
 | YouTube · Related Videos | `GET /v1/youtube/post_related_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/post-related-posts/index.md) |
@@ -321,7 +322,10 @@ If `find_endpoint` or another SocialTap tool is in your tool list, use the tools
 | YouTube · Search | `GET /v1/youtube/search_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/search-posts/index.md) |
 | YouTube · Channel Search | `GET /v1/youtube/search_profiles` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/search-profiles/index.md) |
 | YouTube · Search Suggestions | `GET /v1/youtube/search_suggestions` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/search-suggestions/index.md) |
+| YouTube · Sound Shorts | `GET /v1/youtube/sound_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/sound-posts/index.md) |
+| YouTube · Trending Videos | `GET /v1/youtube/top_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/top-posts/index.md) |
 | YouTube · Transcript | `GET /v1/youtube/transcript` | 1 credit (captions) or 2 credits + 2 per started minute of media (speech-to-text, automatic up to 3 minutes, longer with transcribe_audio=true) per request | [docs](https://socialtap.dev/docs/reference/youtube/transcript/index.md) |
+| YouTube · Trending Shorts | `GET /v1/youtube/trending_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/youtube/trending-posts/index.md) |
 
 ## Example
 

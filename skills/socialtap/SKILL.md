@@ -67,6 +67,7 @@ If `find_endpoint` or another SocialTap tool is in your tool list, use the tools
 | Cosmos · Post | `GET /v1/cosmos/post` | 1 credit per request | [docs](https://socialtap.dev/docs/reference/cosmos/post/index.md) |
 | Cosmos · Posts | `GET /v1/cosmos/posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/cosmos/posts/index.md) |
 | Cosmos · Profile | `GET /v1/cosmos/profile` | 1 credit per request | [docs](https://socialtap.dev/docs/reference/cosmos/profile/index.md) |
+| Cosmos · Collection Search | `GET /v1/cosmos/search_collections` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/cosmos/search-collections/index.md) |
 | Cosmos · Search | `GET /v1/cosmos/search_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/cosmos/search-posts/index.md) |
 | Facebook Ad Library · Ad | `GET /v1/facebook/ad` | 1 credit per request | [docs](https://socialtap.dev/docs/reference/facebook/ad/index.md) |
 | Facebook Ad Library · Ad Transcript | `GET /v1/facebook/ad_transcript` | 2 credits + 2 per started minute of media (speech-to-text, automatic up to 3 minutes, longer with transcribe_audio=true) per request | [docs](https://socialtap.dev/docs/reference/facebook/ad-transcript/index.md) |

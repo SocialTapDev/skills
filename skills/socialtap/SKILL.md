@@ -1,6 +1,6 @@
 ---
 name: socialtap
-description: "Get live public social media data with the SocialTap API: activity, ads, albums, audiences, comments, communities, contribution calendars, downloads, effects, embeds, engagement stats, events, hashtags, issues, jobs, livestreams, offers, places, playlists, podcasts, posts, products, profiles, readmes, relationships, releases, repositories, reviews, sounds, suggestions, topics, transcripts, trends, usernames, web pages, web results and wiki pages from Amazon, Apple Music, Bluesky, Cosmos, Facebook, Facebook Ad Library, Facebook Marketplace, Facebook Events, Fandom, GitHub, Google Ads Transparency Center, Hacker News, Instagram, Kick, Komi, Kwai, Lnk.Bio, LinkedIn, LinkedIn Ad Library, Linkme, Linktree, Pillar, Pinterest, Reddit, Rumble, Snapchat, SoundCloud, Spotify, Telegram, Threads, TikTok, TikTok Ad Library, TikTok Shop, Truth Social, Twitch, X, Yelp and YouTube. One API key, one schema per kind of data, and you pay only for successful requests. Use when the user asks to get, scrape, search, download o…"
+description: "Get live public social media data with the SocialTap API: posts, profiles, comments, transcripts, ads, hashtags, web results, playlists, products, engagement stats, communities, albums, jobs, repositories, events, issues, suggestions, livestreams, wiki pages, activity, downloads, places, podcasts, reviews, sounds, topics, trends, audiences, contribution calendars and more from TikTok, Instagram, Facebook, YouTube, Reddit, Threads, GitHub, LinkedIn, X, Spotify, Hacker News, Amazon, Apple Music, Fandom, Pinterest, Cosmos, Rumble, Bluesky, Twitch, Telegram, TikTok Shop, Kwai, Snapchat, SoundCloud, Truth Social, Kick, Komi, Lnk.Bio, Linkme, Linktree, Pillar, Yelp, TikTok Ad Library, Facebook Ad Library, Facebook Events, Facebook Marketplace, Google Ads Transparency Center and LinkedIn Ad Library. One API key, one schema per kind of data, and you pay only for successful requests. Use when the user asks to get, scrape, search, download or analyze public data from any of these platforms, or to build code that does."
 metadata:
   homepage: "https://socialtap.dev"
   docs: "https://socialtap.dev/llms.txt"
@@ -32,6 +32,10 @@ If `find_endpoint` or another SocialTap tool is in your tool list, use the tools
 14. **MCP.** Connect the remote server at `https://socialtap.dev/mcp` (Streamable HTTP): it signs your user in with their browser, or takes the API key as `Authorization: Bearer <key>` or in the `x-api-key` header. It lists `find_endpoint`, `get_post`, `list_posts`, `get_profile`, `list_comments`, `get_transcript`, `get_engagement`, `get_playlist`, `search`, `call_endpoint`, `batch`, `search_docs`, `read_doc`, `get_account`, `buy_credits` and `send_feedback`: `find_endpoint` names the endpoint for a need or a link, and `call_endpoint` calls any endpoint; `?tools=all` on its URL lists every tool. Setup in [the agent guide](https://socialtap.dev/docs/agents/index.md).
 15. **Send feedback.** Wrong or missing data, a refused input that should work, an unhelpful error or docs page, a missing endpoint: tell us with `send_feedback` over MCP or `POST https://socialtap.dev/v1/feedback` (`category`, `message`, `request_id`; free, no key needed). Ask your user first if it would quote their work.
 16. **Verify.** Before building on an endpoint, run its example request (on its docs page) and check that `data` is not empty. Report the endpoint, `meta.credits_charged` and any `error.code` you saw.
+
+## SDK and CLI
+
+In TypeScript, `npm install socialtap` gives a typed method for every endpoint, with retries and pagination ([TypeScript SDK](https://socialtap.dev/docs/sdks/typescript/index.md)); `import { socialtapTools } from "socialtap/ai"` hands the MCP server's tools to a model in your own code; `npx socialtap` calls any endpoint from a shell, and `npx socialtap init` sets up your coding agents (the Agent Skill and the MCP server).
 
 ## Endpoints
 
@@ -355,6 +359,20 @@ If `find_endpoint` or another SocialTap tool is in your tool list, use the tools
 curl 'https://socialtap.dev/v1/tiktok/profile?handle=nasa' \
   -H "x-api-key: $SOCIALTAP_API_KEY"
 ```
+
+## Workflow skills
+
+For one of these jobs, read its skill before you start: the calls in order, what the result should hold, what it costs and what to avoid.
+
+- [Ad intelligence](https://socialtap.dev/.well-known/agent-skills/socialtap-ad-monitoring/SKILL.md): See what competitors advertise on Meta, TikTok and Google: the offers they repeat, the creatives they keep running and what changed since you last looked.
+- [Creator discovery](https://socialtap.dev/.well-known/agent-skills/socialtap-creator-discovery/SKILL.md): Find creators in a niche across TikTok, Instagram and Threads, then enrich each one with their audience, engagement rate and links.
+- [Analytics dashboards](https://socialtap.dev/.well-known/agent-skills/socialtap-analytics-dashboard/SKILL.md): Track any public TikTok, Instagram or YouTube account in your own dashboard: follower growth, engagement rate and each new post's numbers.
+- [Video intelligence](https://socialtap.dev/.well-known/agent-skills/socialtap-video-intelligence/SKILL.md): Turn public YouTube, TikTok and Instagram videos into text your AI can use: timestamped transcripts, the comments and each video's details.
+- [Brand monitoring](https://socialtap.dev/.well-known/agent-skills/socialtap-brand-monitoring/SKILL.md): Catch what people say about a brand across TikTok, Instagram, Threads, Reddit and Rumble: new mentions, their sentiment and the posts spreading fastest.
+- [Creator vetting](https://socialtap.dev/.well-known/agent-skills/socialtap-creator-vetting/SKILL.md): Before a sponsorship or a collaboration, see who a creator is, what they post and how their audience responds on TikTok, Instagram and YouTube.
+- [Clipper payouts](https://socialtap.dev/.well-known/agent-skills/socialtap-clipper-payouts/SKILL.md): Pay clippers and creators on results: read the live view count of each submitted video on TikTok, Instagram, YouTube, Facebook and Rumble.
+- [Link-in-bio tools](https://socialtap.dev/.well-known/agent-skills/socialtap-link-in-bio/SKILL.md): Fill in a user's page at sign-up: paste a handle and get their picture, bio, links and latest posts from TikTok, Instagram, YouTube or Threads.
+- [Reddit monitoring](https://socialtap.dev/.well-known/agent-skills/socialtap-reddit-monitoring/SKILL.md): Watch Reddit for a brand, a product or a problem people want solved: new posts and comments that mention it, the subreddits they're in and how they're voted.
 
 ## More
 

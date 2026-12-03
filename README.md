@@ -2,7 +2,7 @@
 
 SocialTap is the social media scraper API for developers and AI agents. Send a public link, a handle or a search and get live data back in one schema. Failed requests are free.
 
-These skills teach your coding agent when to use SocialTap and how to call it. The `socialtap` skill covers the API and every endpoint; each of the others does one job end to end, from the calls to the finished result. They work in Claude Code, Codex, Cursor, Grok Build and any agent that loads skills (SKILL.md).
+These skills teach your coding agent when to use SocialTap and how to call it. The `socialtap` skill covers the API and every endpoint; each of the others does one job end to end, from the calls to the finished result. They work in Claude Code, Codex, Grok Build (formerly Cursor) and any agent that loads skills (SKILL.md).
 
 ## Install
 

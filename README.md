@@ -31,11 +31,11 @@ Or run `npx socialtap init`: it installs the `socialtap` skill and connects the 
 
 ## More
 
-- Get an API key: https://socialtap.dev/signup/?ref=agents
+- Get an API key: [socialtap.dev/signup/](https://socialtap.dev/signup/?ref=gh-skills)
 - Docs for agents: https://socialtap.dev/llms.txt
 - The same skills on the site: https://socialtap.dev/.well-known/agent-skills/index.json (the `socialtap` skill: https://socialtap.dev/.well-known/agent-skills/socialtap/SKILL.md)
 - MCP server: https://github.com/SocialTapDev/socialtap-mcp
-- SDKs: [Go](https://github.com/SocialTapDev/socialtap-go) · [Python](https://github.com/SocialTapDev/socialtap-python) · [TypeScript](https://github.com/SocialTapDev/socialtap-node)
+- SDKs: [TypeScript](https://github.com/SocialTapDev/socialtap-node) · [Python](https://github.com/SocialTapDev/socialtap-python) · [Go](https://github.com/SocialTapDev/socialtap-go)
 
 ---
 

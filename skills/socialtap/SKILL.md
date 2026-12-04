@@ -298,6 +298,7 @@ In TypeScript, `npm install socialtap` gives a typed method for every endpoint, 
 | TikTok · Posts | `GET /v1/tiktok/posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/tiktok/posts/index.md) |
 | TikTok · Profile | `GET /v1/tiktok/profile` | 1 credit per request | [docs](https://socialtap.dev/docs/reference/tiktok/profile/index.md) |
 | TikTok · Comment Replies | `GET /v1/tiktok/replies` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/tiktok/replies/index.md) |
+| TikTok · Reposts | `GET /v1/tiktok/reposts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/tiktok/reposts/index.md) |
 | TikTok Ad Library · Search | `GET /v1/tiktok/search_ads` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/tiktok/search-ads/index.md) |
 | TikTok · Hashtag Search | `GET /v1/tiktok/search_hashtags` | 1 credit + 1 per result filled in (with fill=true) per page | [docs](https://socialtap.dev/docs/reference/tiktok/search-hashtags/index.md) |
 | TikTok · Search | `GET /v1/tiktok/search_posts` | 1 credit per page | [docs](https://socialtap.dev/docs/reference/tiktok/search-posts/index.md) |
